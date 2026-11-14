@@ -8,9 +8,11 @@ honest and so anyone can see what I've been reading.
 
 ## Areas
 
-- **`ml`** — architectures, training and optimization, representation learning.
-- **`nlp`** — language models, prompting, evaluation, alignment.
-- **`security`** — cryptography, attacks and defenses, privacy-preserving methods.
+- **`ml`** — neural network architectures, training and optimization techniques, representation learning, generalization, regularization, transfer learning, and benchmarking methodologies.
+- **`nlp`** — language models, text classification, named entity recognition, machine translation, prompting strategies, evaluation metrics, alignment, and linguistic analysis.
+- **`cv`** — object detection, image classification, semantic and instance segmentation, image generation, visual understanding, video analysis, 3D vision, and multimodal vision-language tasks.
+- **`llm`** — large language model architectures, pretraining and scaling laws, fine-tuning and adaptation (LoRA, RLHF), prompt engineering, in-context learning, reasoning, hallucination mitigation, efficient inference, and deployment.
+- **`security`** — cryptography, adversarial attacks and defenses, privacy-preserving methods, differential privacy, federated learning, model robustness, and secure computation.
 
 ## Index
 
