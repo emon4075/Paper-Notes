@@ -18,10 +18,11 @@ honest and so anyone can see what I've been reading.
 
 <!-- INDEX:START -->
 
-_5 papers · nlp (4), ml (1) · 3 read in the last 30 days_
+_6 papers · nlp (5), ml (1) · 4 read in the last 30 days_
 
 | Date Read | Paper | Venue/Year | Area | Depth |
 | --- | --- | --- | --- | --- |
+| 2026-11-28 | [CricBakko: A New Bangla Dataset on Bangladesh Cricket for Sentiment Analysis](notes/2026-11-28-CricBakko.md) | 2nd International Conference on Next-Generation Computing, IoT and Machine Learning (NCIM) 2025 | nlp | skim |
 | 2026-11-17 | [BanglaSportsEmotion: A Sports-Focused Bangla Sentiment Corpus with Transformer and Classical Machine Learning Benchmarks](notes/2026-11-17-BanglaSportsEmotion.md) | 28th International Conference on Computer and Information Technology (ICCIT) 2025 | nlp | skim |
 | 2026-11-14 | [World Cup 2014 in the Twitter World: A big data analysis of sentiments in U.S. sports fans’ tweets](notes/2026-11-14-big-data-analysis-of-sentiments-in-us-during-wc-14.md) | Computers in Human Behavior 2015 | nlp | skim |
 | 2026-11-12 | [Leveraging sentiment analysis of Arabic Tweets for the 2022 FIFA World Cup insights, incorporating the gulf region](notes/2026-11-12-arabic-sentiment-analysis-on-wc-22.md) | Managing Sport and Leisure 2024 | nlp | skim |
